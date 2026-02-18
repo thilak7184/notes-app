@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Notes App</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-title">My <span>Notes</span> 📝</div>
+    <div class="note-count" id="note-count">0 notes</div>
+  </div>
+
+  <div class="container">
+
+    <!-- SEARCH + ADD BTN -->
+    <div class="search-wrap">
+      <input class="search-input" id="search-input" type="text"
+        placeholder="🔍  Search notes..." oninput="renderNotes()"/>
+      <button class="add-btn" onclick="toggleForm()">+ New Note</button>
+    </div>
+
+    <!-- ADD / EDIT FORM -->
+    <div class="form-card" id="form-card">
+      <input class="form-title-input" id="f-title" type="text"
+        placeholder="Note title..."/>
+      <textarea class="form-body-input" id="f-body"
+        placeholder="Write your note here..."></textarea>
+
+      <div class="color-row">
+        <span class="color-label">Label:</span>
+        <div class="color-dot selected" style="background:#fff9c4"
+          onclick="selectColor('#fff9c4', this)"></div>
+        <div class="color-dot" style="background:#ffd6d6"
+          onclick="selectColor('#ffd6d6', this)"></div>
+        <div class="color-dot" style="background:#d6f5e3"
+          onclick="selectColor('#d6f5e3', this)"></div>
+        <div class="color-dot" style="background:#d6eaff"
+          onclick="selectColor('#d6eaff', this)"></div>
+        <div class="color-dot" style="background:#f3d6ff"
+          onclick="selectColor('#f3d6ff', this)"></div>
+        <div class="color-dot" style="background:#ffffff; border:1.5px solid #e8eaf0;"
+          onclick="selectColor('#ffffff', this)"></div>
+      </div>
+
+      <div class="form-btns">
+        <button class="cancel-btn" onclick="cancelForm()">Cancel</button>
+        <button class="save-btn" onclick="saveNote()">Save Note</button>
+      </div>
+    </div>
+
+    <!-- NOTES GRID -->
+    <div class="notes-grid" id="notes-grid"></div>
+
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>

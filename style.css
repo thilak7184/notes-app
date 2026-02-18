@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #f5f6fa;
+  min-height: 100vh;
+  color: #1a1a2e;
+}
+
+/* TOP BAR */
+.topbar {
+  background: #ffffff;
+  padding: 16px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e8eaf0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.topbar-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.topbar-title span {
+  color: #6366f1;
+}
+
+.note-count {
+  font-size: 0.82rem;
+  color: #8b8fa8;
+  font-weight: 600;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 20px;
+}
+
+/* SEARCH */
+.search-wrap {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px 18px;
+  border: 1.5px solid #e8eaf0;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #6366f1;
+}
+
+.add-btn {
+  padding: 12px 22px;
+  background: #6366f1;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #4f46e5;
+}
+
+/* FORM */
+.form-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1.5px solid #e8eaf0;
+  padding: 22px;
+  margin-bottom: 24px;
+  display: none;
+}
+
+.form-card.show {
+  display: block;
+}
+
+.form-title-input,
+.form-body-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #e8eaf0;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+.form-title-input {
+  font-weight: 700;
+}
+
+.form-body-input {
+  resize: none;
+  height: 90px;
+}
+
+/* COLORS */
+.color-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.color-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #8b8fa8;
+}
+
+.color-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.color-dot.selected {
+  border-color: #1a1a2e;
+}
+
+/* BUTTONS */
+.form-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.save-btn,
+.cancel-btn {
+  padding: 10px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.save-btn {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+}
+
+.cancel-btn {
+  background: #f5f6fa;
+  border: 1.5px solid #e8eaf0;
+  color: #8b8fa8;
+}
+
+/* NOTES GRID */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.note-card {
+  border-radius: 16px;
+  padding: 20px;
+  border: 1.5px solid rgba(0,0,0,0.07);
+}
+
+.note-title {
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.note-body {
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+  white-space: pre-wrap;
+}
+
+.note-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-date {
+  font-size: 0.7rem;
+  color: #adb0c0;
+}
+
+.note-actions button {
+  border: none;
+  cursor: pointer;
+  padding: 5px 8px;
+  border-radius: 6px;
+}
